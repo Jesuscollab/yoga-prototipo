@@ -1,0 +1,75 @@
+{
+    "navbar_home": "Inicio",
+    "navbar_classes": "Clases",
+    "navbar_instructors": "Instructores",
+    "navbar_about": "Sobre Nosotros",
+    "navbar_contact": "Contacto",
+
+    "hero_title": "Encuentra tu equilibrio en Cabarete",
+    "hero_subtitle": "Clases de yoga para todos los niveles en un espacio cálido y natural.",
+    "hero_button": "Explorar clases",
+    "hero_secondary": "Vivir la experiencia",
+
+    "exp_title": "La experiencia Cabarete",
+    "exp_text": "Un espacio cálido, natural y auténtico donde el yoga se vive con comunidad, luz natural y energía tropical.",
+"classes_title": "Nuestras clases",
+"class1_title": "Yoga en Estudio",
+"class1_desc": "Una práctica guiada en un espacio cálido y natural, ideal para todos los niveles.",
+"class2_title": "Flow en Grupo",
+"class2_desc": "Secuencias fluidas que conectan respiración y movimiento en un ambiente tropical.",
+"class3_title": "Yoga Restaurativo",
+"class3_desc": "Posturas suaves para liberar tensión y renovar energía en un espacio tranquilo.",
+    "about_title": "Sobre Nosotros",
+    "about_subtitle": "Un espacio dedicado al bienestar, la conexión y la armonía.",
+
+    "about_our_story_title": "Nuestra Historia",
+    "about_our_story_text": "Yoga Studio nace dentro de Flores Surf Camp como un espacio para reconectar con el cuerpo, la mente y la naturaleza. Inspirados por la energía única de Cabarete, creamos un ambiente cálido y auténtico donde cada persona puede explorar su práctica a su propio ritmo.",
+
+    "about_philosophy_title": "Nuestra Filosofía",
+    "about_philosophy_text": "Creemos en un yoga accesible, inclusivo y consciente. Nuestro enfoque combina tradición, movimiento natural y respiración profunda para crear experiencias transformadoras, sin importar el nivel o la edad.",
+
+    "about_cabarete_title": "Cabarete: Nuestro Hogar",
+    "about_cabarete_text": "Rodeado de mar, viento y naturaleza tropical, Cabarete es el escenario perfecto para una práctica de yoga auténtica. Aquí, la energía del Caribe se mezcla con la tranquilidad del estudio para ofrecer un espacio único de bienestar.",
+    "contact_title": "Contáctanos",
+"contact_subtitle": "Estamos aquí para ayudarte. Envíanos un mensaje y te responderemos pronto.",
+"contact_name": "Nombre",
+"contact_email": "Correo electrónico",
+"contact_message": "Mensaje",
+"contact_send": "Enviar mensaje", 
+"contact_location_title": "Ubicación",
+"contact_location_desc": "Flores Surf Camp, Cabarete, República Dominicana",
+"contact_location_button": "Ver en Google Maps",
+"footer_title": "Yoga Studio",
+"footer_location": "Flores Surf Camp, Cabarete, República Dominicana",
+"footer_map": "Ver en Google Maps",
+
+"footer_nav": "Navegación",
+"footer_home": "Inicio",
+"footer_classes": "Clases",
+"footer_instructors": "Instructores",
+"footer_about": "Sobre Nosotros",
+"footer_contact": "Contacto",
+
+"footer_social": "Redes Sociales",
+"footer_instagram": "Instagram",
+"footer_facebook": "Facebook",
+"footer_whatsapp": "WhatsApp",
+
+"footer_rights": "© 2026 Yoga Studio - Todos los derechos reservados",
+"navbar_logo": "Yoga Studio",
+"contact_success": "✔ Tu mensaje ha sido enviado. ¡Gracias por escribirnos!",
+"about_story_title": "Nuestra Historia",
+"about_story_text": "Yoga Studio nace dentro de Flores Surf Camp como un espacio para reconectar con el cuerpo, la mente y la naturaleza. Inspirados por la energía única de Cabarete, creamos un ambiente cálido y auténtico donde cada persona puede explorar su práctica a su propio ritmo.",
+
+"about_mission_title": "Nuestra Filosofía",
+"about_mission_text": "Creemos en un yoga accesible, inclusivo y consciente. Nuestro enfoque combina tradición, movimiento natural y respiración profunda para crear experiencias transformadoras, sin importar el nivel o la edad.",
+
+"about_experience_title": "Nuestra Experiencia",
+"about_experience_text": "Nuestro equipo está formado por instructores apasionados que integran técnicas modernas y tradicionales. Cada clase está diseñada para ofrecer equilibrio, bienestar y una conexión profunda contigo mismo.",
+
+"about_location_title": "Cabarete: Nuestro Hogar",
+"about_location_text": "Rodeado de mar, viento y naturaleza tropical, Cabarete es el escenario perfecto para una práctica de yoga auténtica. Aquí, la energía del Caribe se mezcla con la tranquilidad del estudio para ofrecer un espacio único de bienestar.",
+"gallery_title": "Galería",
+"gallery_intro": "Un vistazo a la energía, luz y armonía que se vive en nuestro estudio y en Cabarete.",
+"navbar_gallery": "Galería"
+}

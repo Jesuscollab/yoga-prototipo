@@ -1,0 +1,76 @@
+{
+    "navbar_home": "Home",
+    "navbar_classes": "Classes",
+    "navbar_instructors": "Instructors",
+    "navbar_about": "About Us",
+    "navbar_contact": "Contact",
+
+    "hero_title": "Find your balance in Cabarete",
+    "hero_subtitle": "Yoga classes for all levels in a warm, natural space.",
+    "hero_button": "Explore classes",
+    "hero_secondary": "Live the experience",
+
+    "exp_title": "The Cabarete Experience",
+    "exp_text": "A warm, natural and authentic space where yoga is lived with community, natural light and tropical energy.",
+"classes_title": "Our Classes",
+"class1_title": "Studio Yoga",
+"class1_desc": "A guided practice in a warm, natural space suitable for all levels.",
+"class2_title": "Group Flow",
+"class2_desc": "Dynamic sequences that connect breath and movement in a tropical environment.",
+"class3_title": "Restorative Yoga",
+"class3_desc": "Gentle postures to release tension and restore energy in a peaceful setting.",
+
+    "about_title": "About Us",
+    "about_subtitle": "A space dedicated to wellness, connection, and harmony.",
+
+    "about_our_story_title": "Our Story",
+    "about_our_story_text": "Yoga Studio was born inside Flores Surf Camp as a place to reconnect with body, mind, and nature. Inspired by the unique energy of Cabarete, we created a warm and authentic environment where everyone can explore their practice at their own pace.",
+
+    "about_philosophy_title": "Our Philosophy",
+    "about_philosophy_text": "We believe in accessible, inclusive, and mindful yoga. Our approach blends tradition, natural movement, and deep breathing to create transformative experiences for all levels and ages.",
+
+    "about_cabarete_title": "Cabarete: Our Home",
+    "about_cabarete_text": "Surrounded by ocean, wind, and tropical nature, Cabarete is the perfect setting for an authentic yoga practice. Here, Caribbean energy meets studio tranquility to offer a unique space for well-being.",
+    "contact_title": "Contact Us",
+"contact_subtitle": "We're here to help. Send us a message and we'll get back to you soon.",
+"contact_name": "Name",
+"contact_email": "Email",
+"contact_message": "Message",
+"contact_send": "Send Message",
+"contact_location_title": "Location",
+"contact_location_desc": "Flores Surf Camp, Cabarete, Dominican Republic",
+"contact_location_button": "View on Google Maps",
+"footer_title": "Yoga Studio",
+"footer_location": "Flores Surf Camp, Cabarete, Dominican Republic",
+"footer_map": "View on Google Maps",
+
+"footer_nav": "Navigation",
+"footer_home": "Home",
+"footer_classes": "Classes",
+"footer_instructors": "Instructors",
+"footer_about": "About Us",
+"footer_contact": "Contact",
+
+"footer_social": "Social Media",
+"footer_instagram": "Instagram",
+"footer_facebook": "Facebook",
+"footer_whatsapp": "WhatsApp",
+
+"footer_rights": "© 2026 Yoga Studio – All rights reserved",
+"navbar_logo": "Yoga Studio",
+"contact_success": "✔ Your message has been sent. Thank you for contacting us!",
+"about_story_title": "Our Story",
+"about_story_text": "Yoga Studio was born inside Flores Surf Camp as a space to reconnect with the body, mind, and nature. Inspired by the unique energy of Cabarete, we created a warm and authentic environment where everyone can explore their practice at their own pace.",
+
+"about_mission_title": "Our Philosophy",
+"about_mission_text": "We believe in accessible, inclusive, and mindful yoga. Our approach blends tradition, natural movement, and deep breathing to create transformative experiences for all levels and ages.",
+
+"about_experience_title": "Our Experience",
+"about_experience_text": "Our team is made up of passionate instructors who integrate both modern and traditional techniques. Each class is designed to offer balance, well‑being, and a deeper connection with yourself.",
+
+"about_location_title": "Cabarete: Our Home",
+"about_location_text": "Surrounded by ocean, wind, and tropical nature, Cabarete is the perfect setting for an authentic yoga practice. Here, Caribbean energy blends with the calm of the studio to create a unique space of well‑being.",
+"gallery_title": "Gallery",
+"gallery_intro": "A glimpse into the energy, light, and harmony that define our studio and Cabarete.",
+"navbar_gallery": "Gallery"
+}

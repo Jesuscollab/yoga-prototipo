@@ -1,0 +1,76 @@
+{
+    "navbar_home": "首页",
+    "navbar_classes": "课程",
+    "navbar_instructors": "教练",
+    "navbar_about": "关于我们",
+    "navbar_contact": "联系",
+
+    "hero_title": "在卡巴雷特找到你的平衡",
+    "hero_subtitle": "适合所有级别的瑜伽课程，在温暖自然的空间中练习。",
+    "hero_button": "查看课程",
+    "hero_secondary": "体验氛围",
+
+    "exp_title": "卡巴雷特体验",
+    "exp_text": "一个温暖自然的空间，在这里瑜伽与社区、自然光和热带能量融为一体。",
+"classes_title": "我们的课程",
+"class1_title": "工作室瑜伽",
+"class1_desc": "在温暖自然的空间中进行的引导练习，适合所有级别。",
+"class2_title": "团体流瑜伽",
+"class2_desc": "在热带环境中，将呼吸与动作相连的动态序列。",
+"class3_title": "恢复瑜伽",
+"class3_desc": "温和的体式，帮助释放紧张并恢复能量。",
+    "about_title": "关于我们",
+    "about_subtitle": "一个致力于健康、连接与和谐的空间。",
+
+    "about_our_story_title": "我们的故事",
+    "about_our_story_text": "Yoga Studio 诞生于 Flores Surf Camp，旨在提供一个让身心与自然重新连接的空间。受卡巴雷特独特能量的启发，我们打造了一个温暖而真实的环境，让每个人都能以自己的节奏探索瑜伽练习。",
+
+    "about_philosophy_title": "我们的理念",
+    "about_philosophy_text": "我们相信瑜伽应该是可接近的、包容的、专注的。我们的教学融合传统、自然运动与深呼吸，为所有年龄与水平的人带来转化性的体验。",
+
+    "about_cabarete_title": "卡巴雷特：我们的家",
+    "about_cabarete_text": "被海洋、风与热带自然环绕，卡巴雷特是进行真实瑜伽练习的完美地点。在这里，加勒比的能量与瑜伽室的宁静相融合，创造出独特的身心空间。",
+    "contact_title": "联系我们",
+"contact_subtitle": "我们随时为您提供帮助。发送消息，我们会尽快回复。",
+"contact_name": "姓名",
+"contact_email": "电子邮件",
+"contact_message": "留言",
+"contact_send": "发送",
+"contact_location_title": "位置",
+"contact_location_desc": "Flores Surf Camp，多米尼加共和国卡巴雷特",
+"contact_location_button": "在 Google 地图中查看",
+"footer_title": "瑜伽工作室",
+"footer_location": "Flores Surf Camp，多米尼加共和国卡巴雷特",
+"footer_map": "在 Google 地图中查看",
+
+"footer_nav": "导航",
+"footer_home": "首页",
+"footer_classes": "课程",
+"footer_instructors": "教练",
+"footer_about": "关于我们",
+"footer_contact": "联系",
+
+"footer_social": "社交媒体",
+"footer_instagram": "Instagram",
+"footer_facebook": "Facebook",
+"footer_whatsapp": "WhatsApp",
+
+"footer_rights": "© 2026 瑜伽工作室 – 版权所有",
+"navbar_logo": "Yoga Studio",
+"contact_success": "✔ 您的讯息已成功发送。感谢您的联系！",
+"about_story_title": "我们的故事",
+"about_story_text": "Yoga Studio 诞生于 Flores Surf Camp，旨在提供一个让身心与自然重新连接的空间。受卡巴雷特独特能量的启发，我们打造了一个温暖而真实的环境，让每个人都能以自己的节奏探索瑜伽练习。",
+
+"about_mission_title": "我们的理念",
+"about_mission_text": "我们相信瑜伽应该是可接近的、包容的、专注的。我们的教学融合传统、自然运动与深呼吸，为所有年龄与水平的人带来转化性的体验。",
+
+"about_experience_title": "我们的经验",
+"about_experience_text": "我们的团队由充满热情的教练组成，他们融合现代与传统技巧。每节课都旨在为你带来平衡、健康与更深层的自我连接。",
+
+"about_location_title": "卡巴雷特：我们的家",
+"about_location_text": "被海洋、风与热带自然环绕，卡巴雷特是进行真实瑜伽练习的完美地点。在这里，加勒比的能量与瑜伽室的宁静相融合，创造出独特的身心空间。",
+"gallery_title": "画廊",
+"gallery_intro": "一窥我们瑜伽室与卡巴雷特所散发的能量、光线与和谐氛围。",
+"navbar_gallery": "画廊"
+}
+
